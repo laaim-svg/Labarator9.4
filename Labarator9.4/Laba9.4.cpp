@@ -42,13 +42,13 @@ int main() {
         }
     }
 
-    cout << "\n=== C-строки (чётные индексы) ===\n";
+    cout << "\nC-строки (чётные индексы)\n";
     for (int i = 0; i < n; i += 2) {
         if (strlen(cWords[i]) > 0)
             cout << "  cWords[" << i << "] = " << cWords[i] << endl;
     }
 
-    cout << "\n=== C++ строки (чётные индексы) ===\n";
+    cout << "\nC++ строки (чётные индексы)\n";
     for (int i = 0; i < n; i += 2) {
         if (!cppWords[i].empty())
             cout << "  cppWords[" << i << "] = " << cppWords[i] << endl;
